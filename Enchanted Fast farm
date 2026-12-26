@@ -74,7 +74,7 @@ end
 
 library:EnableAntiAFK()
 
-local silence = library:AddWindow("Silence | Fast Farming - " .. greeting(), {
+local silence = library:AddWindow("Enchanted Hub | Fast Farming - " .. greeting(), {
     main_color = Color3.fromRGB(138, 0, 0),
     min_size = Vector2.new(500, 560),
     can_resize = true
@@ -83,7 +83,7 @@ local silence = library:AddWindow("Silence | Fast Farming - " .. greeting(), {
 runtime:Spawn(function()
     while true do
         task.wait(60)
-        silence:SetTitle("Silence | Fast Farming - " .. greeting())
+        silence:SetTitle("Enchanted Hub | Fast Farming - " .. greeting())
     end
 end)
 
